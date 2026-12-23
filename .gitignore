@@ -1,0 +1,18 @@
+﻿# Dependencies & build outputs
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
